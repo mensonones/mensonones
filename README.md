@@ -2,16 +2,12 @@
 
 # Emerson Vieira
 
-### Mobile systems • Native performance • Security
+### Distributed Systems • Performance Engineering • Security
 
-I build things where **JavaScript meets the operating system** —
-from React Native and JSI/C++ to Android internals, on-device computing and application security.
+Software Engineer at **Pismo (Visa)**.
 
-<br/>
+Interested in building reliable, efficient and secure software — from low-level native integrations to distributed systems and financial infrastructure.
 
-<a href="https://github.com/mensonones">
-  <img src="https://img.shields.io/badge/GitHub-mensonones-181717?style=flat-square&logo=github" />
-</a>
 <a href="https://www.linkedin.com/in/emersonvieira1/">
   <img src="https://img.shields.io/badge/LinkedIn-Emerson_Vieira-0A66C2?style=flat-square&logo=linkedin" />
 </a>
@@ -20,42 +16,45 @@ from React Native and JSI/C++ to Android internals, on-device computing and appl
 
 ---
 
-## What I like building
+## Engineering interests
 
 ```text
-Mobile        → React Native · Android · Kotlin
-Native        → C++ · JSI · JNI · Fabric
-Backend       → Node.js · Go · APIs · distributed systems
-Performance   → profiling · memory · rendering · data-intensive UI
-Security      → mobile · APIs · vulnerability research
-AI / Local    → embeddings · vector search · on-device inference
+Distributed Systems  → consistency · concurrency · reliability
+Financial Systems    → transactions · idempotency · data integrity
+Backend Engineering  → Java · Go · Node.js · Rust
+Performance          → profiling · memory · efficient data structures
+Native Systems       → C++ · Kotlin · JSI · JNI
+Security             → vulnerability research · application security
+On-device Computing  → vector search · local inference
 ```
 
-Most of my work lives at the boundaries between layers:
-
-**JS ↔ Native · Mobile ↔ Backend · Performance ↔ Product · Software ↔ Security**
+I'm particularly interested in understanding what happens beneath abstractions, how systems behave under pressure, and the engineering trade-offs behind software design.
 
 ---
 
-## Selected work
+## Selected open source projects
 
-### 🔎 [expo-vector-search](https://github.com/mensonones/expo-vector-search)
+### [Rustyfin](https://github.com/mensonones/rustyfin)
 
-On-device vector similarity search for Expo / React Native.
+A lightweight, Jellyfin-compatible media server written in Rust, designed to run efficiently on modest hardware.
 
-Built around **C++ + JSI**, moving compute-heavy workloads outside the JavaScript runtime and enabling local semantic-search use cases without depending entirely on remote infrastructure.
+Focused on low memory consumption, efficient media streaming and minimal resource overhead.
 
-`C++` `JSI` `React Native` `Vector Search` `On-device`
+`Rust` `SQLite` `HTTP` `Systems Engineering`
 
----
+### [expo-vector-search](https://github.com/mensonones/expo-vector-search)
 
-### 🌐 [expo-spatial-layer-app](https://github.com/mensonones/expo-spatial-layer-app)
+On-device vector similarity search for Expo and React Native.
 
-An experiment in high-density native spatial rendering.
+Built around C++ and JSI, moving compute-heavy workloads outside the JavaScript runtime to enable efficient local semantic search.
 
-Designed to explore rendering and interaction with **200k+ dynamic data points** while keeping the mobile UI responsive.
+`C++` `JSI` `Vector Search` `React Native`
 
-`Rendering` `Native` `Performance` `Spatial Data`
+### [expo-spatial-layer-app](https://github.com/mensonones/expo-spatial-layer-app)
+
+An experiment in high-density native spatial rendering, exploring interaction with 200k+ dynamic data points while maintaining a responsive mobile UI.
+
+`Native Rendering` `Spatial Data` `Performance`
 
 ---
 
@@ -63,23 +62,22 @@ Designed to explore rendering and interaction with **200k+ dynamic data points**
 
 I also spend time breaking assumptions in software.
 
-My research has included mobile applications, APIs, SDKs, authentication flows and cloud infrastructure.
+My research covers application security, APIs, SDKs, authentication flows and cloud infrastructure.
 
-**CVE-2026-76842** — Path Injection in the Mercado Pago Node.js SDK
+**CVE-2026-76842** — Path Injection in the Mercado Pago Node.js SDK.
 
 [View CVE record](https://www.cve.org/CVERecord?id=CVE-2026-76842)
 
 ---
 
-## The kind of problems I enjoy
+## Currently exploring
 
-* pushing React Native beyond UI development
-* designing native modules and JSI integrations
-* profiling bottlenecks instead of guessing
-* making large datasets feel small on mobile
-* understanding what happens below framework abstractions
-* finding security failures hidden between components
-* experimenting with useful on-device AI
+- Transactional consistency in distributed systems
+- Financial infrastructure and payment processing
+- Concurrency and synchronization mechanisms
+- Fault tolerance and system reliability
+- Performance benchmarking and efficient data structures
+- Security boundaries in complex systems
 
 ---
 
@@ -104,7 +102,7 @@ My research has included mobile applications, APIs, SDKs, authentication flows a
 <br/><br/>
 
 <sub>
-Building software closer to the metal — and occasionally figuring out how to break it.
+Understanding systems. Challenging abstractions. Building reliable software.
 </sub>
 
 </div>
